@@ -2,7 +2,9 @@
 
 <h3>(Tríceps) Pulley Barra <img src="https://treinoemalta.com.br/wp-content/uploads/2023/07/Triceps-Pulley-Barra.gif" width="200px"/></h3>
 
-<h3>(Tríceps) Remada Lateral Máquina <img src="https://image.tuasaude.com/media/article/pa/bl/remada_75619.gif" width="200px"/></h3>
+<h3>(Costas) Remada Lateral Máquina <img src="https://image.tuasaude.com/media/article/pa/bl/remada_75619.gif" width="200px"/></h3>
+
+<h3>(Costas) Puxada Aberta no Pulley <img src="https://grandeatleta.com.br/blog/wp-content/uploads/2024/08/Puxada-frente-pegada-aberta.gif" width="200px"/></h3>
 
 <h3>(Tríceps) Trìceps Corda Cross <img src="https://treinototal.com.br/wp-content/uploads/2023/06/triceps-corda.gif" width="200px"/></h3>
 
