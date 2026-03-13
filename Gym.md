@@ -15,3 +15,8 @@
 <h3>(Pernas) Cadeira Adutora <img src="https://grandeatleta.com.br/blog/wp-content/uploads/2018/05/cadeira-adutora-execucao.gif" width="200px"/></h3>
 
 <h3>(Abdômen) Abdominal Curto Solo <img src="https://grandeatleta.com.br/blog/wp-content/uploads/2018/06/Reto-abdominal-crunch.gif" width="200px"/></h3>
+
+
+
+https://github.com/user-attachments/assets/659e7956-ce30-431e-aa1c-d0261d826268
+
